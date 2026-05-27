@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'core/theme/app_theme.dart';
-import 'screens/test/test_screen.dart';
+import 'screens/splash/splash_screen.dart';
 
 void main() {
   runApp(const MainApp());
@@ -17,7 +17,7 @@ class MainApp extends StatelessWidget {
 
       theme: AppTheme.darkTheme,
 
-      home: const TestScreen(),
+      home: const SplashScreen(),
     );
   }
 }
